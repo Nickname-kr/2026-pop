@@ -60,7 +60,7 @@ def load_data():
     main.py와 같은 폴더에 있는 CSV 파일을 불러옵니다.
     """
 
-    base_dir = Path(__file__).resolve().parent
+    base_dir = Path(__file__).resolve().parent.parent
     csv_path = base_dir / CSV_FILENAME
 
     if not csv_path.is_file():
